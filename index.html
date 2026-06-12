@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Registro de Usuarios</title>
+
+    <meta
+      name="description"
+      content="Aplicación web para registro y gestión de usuarios"
+    />
+
+    <meta name="keywords" content="registro, usuarios, bootstrap, javascript" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"> Mi Sitio </a>
+
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html"> Inicio </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="usuarios.html"> Usuarios </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container mt-4">
+      <h1 class="text-center">Bienvenido</h1>
+
+      <p class="text-center">
+        Sistema básico para registrar usuarios y visualizar la información
+        almacenada.
+      </p>
+
+      <img
+        src="img/reparacion.jpg"
+        class="img-fluid rounded"
+        alt="Banner principal"
+      />
+
+      <div class="text-center mt-4">
+        <button
+          class="btn btn-primary"
+          data-bs-toggle="modal"
+          data-bs-target="#modalRegistro"
+        >
+          Registrarse
+        </button>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalRegistro">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Registro</h5>
+
+            <button class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+
+          <div class="modal-body">
+            <form id="formRegistro">
+              <div class="mb-3">
+                <label class="form-label"> Nombre </label>
+
+                <input type="text" id="nombre" class="form-control" />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label"> Correo </label>
+
+                <input type="email" id="correo" class="form-control" />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label"> Teléfono </label>
+
+                <input type="text" id="telefono" class="form-control" />
+              </div>
+
+              <button type="submit" class="btn btn-success">Guardar</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
